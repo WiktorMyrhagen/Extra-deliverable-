@@ -1,0 +1,6 @@
+* b9a77d1 - Wiktor Correia-Myrhagen, 17 seconds ago : Final run: restart kernel, fix line wrapping
+* 5d2f72c - Wiktor Correia-Myrhagen, 8 minutes ago : Re-run notebook from scratch, update PDF and README
+* f1ace7e - Wiktor Correia-Myrhagen, 18 minutes ago : Ignore .DS_Store
+* 3dfdb6d - Wiktor Correia-Myrhagen, 28 minutes ago : Complete extra deliverable: final notebook and PDF
+* 617a6b2 - Wiktor Correia-Myrhagen, 16 hours ago : Oppsett: notebook, generate_data.py og requirements
+* 829395f - WiktorMyrhagen, 16 hours ago : Initial commit
